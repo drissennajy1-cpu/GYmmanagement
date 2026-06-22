@@ -1,0 +1,148 @@
+:root {
+  --primary: #8a2be2;
+  --secondary: #ff1493;
+  --text-main: #333;
+  --text-muted: #666;
+  --bg-color: #fdfdfd;
+  --bg-card: #ffffff;
+  --border-color: #eee;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: var(--text-main);
+  background-color: var(--bg-color);
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  color: #111;
+  font-weight: 700;
+  margin-top: 1.5em;
+  margin-bottom: 0.5em;
+  page-break-after: avoid;
+}
+
+h1 {
+  font-size: 2.2rem;
+  text-align: center;
+  color: var(--primary);
+  border-bottom: 2px solid var(--primary);
+  padding-bottom: 10px;
+}
+
+h2 {
+  font-size: 1.8rem;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 5px;
+}
+
+h3 {
+  font-size: 1.5rem;
+  color: var(--primary);
+}
+
+h4 {
+  font-size: 1.2rem;
+}
+
+p {
+  margin-bottom: 1em;
+}
+
+a {
+  color: var(--secondary);
+  text-decoration: none;
+}
+
+/* Layout for Print */
+@page {
+  margin: 20mm 15mm;
+  @top-center {
+    content: "Gym Management System Report";
+    font-size: 9pt;
+    color: var(--text-muted);
+  }
+  @bottom-right {
+    content: "Page " counter(page) " of " counter(pages);
+    font-size: 9pt;
+    color: var(--text-muted);
+  }
+}
+
+/* Page Breaks */
+h1, h2 {
+  page-break-before: always;
+}
+
+h1:first-of-type {
+  page-break-before: avoid;
+}
+
+/* Images */
+img {
+  max-width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  margin: 20px auto;
+  display: block;
+}
+
+/* Code Blocks */
+pre, code {
+  font-family: 'Fira Code', Consolas, monospace;
+  background-color: #f5f5f5;
+  border-radius: 4px;
+}
+
+pre {
+  padding: 15px;
+  overflow-x: auto;
+  border: 1px solid #ddd;
+}
+
+code {
+  padding: 2px 4px;
+  color: #c7254e;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1.5em;
+  font-size: 0.95em;
+}
+
+th, td {
+  padding: 12px 15px;
+  border-bottom: 1px solid var(--border-color);
+  text-align: left;
+}
+
+th {
+  background-color: #f9f9f9;
+  font-weight: 600;
+}
+
+tr:nth-child(even) {
+  background-color: #fafafa;
+}
+
+/* Blockquotes */
+blockquote {
+  border-left: 4px solid var(--primary);
+  margin: 0;
+  padding: 10px 20px;
+  background-color: #f9f9f9;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+/* Title Page alignment */
+h1:first-of-type {
+  margin-top: 30vh;
+}
